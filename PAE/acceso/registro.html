@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrarse</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background: #00B050;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .form-container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #00000040;
+            width: 300px;
+            text-align: center;
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            background: #00B050;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #009940;
+        }
+        .btn-secundario {
+            background: transparent;
+            color: #00B050;
+            border: 2px solid #00B050;
+            margin-top: 15px;
+        }
+        .btn-secundario:hover {
+            background: #00B050;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Registrarse</h2>
+        <form action="registro.php" method="POST">
+            <input type="text" name="usuario" placeholder="Nuevo usuario" required>
+            <input type="password" name="contraseña" placeholder="Nueva contraseña" required>
+            <button type="submit">Crear Cuenta</button>
+        </form>
+
+        <a href="acceso.html">
+            <button class="btn-secundario">Volver al Login</button>
+        </a>
+    </div>
+</body>
+</html>
